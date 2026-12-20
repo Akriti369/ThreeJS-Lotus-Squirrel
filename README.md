@@ -1,4 +1,4 @@
-
+---
 <h1 align="center">🪷 Lotus Squirrel 3D designs</h1>
 <p align="center">
   <img src="./preview.png" alt="The Lotus Awakening" width="100%"/>
@@ -6,12 +6,8 @@
 ---
 
 ## 🌿 About the Project
-<p align="center">
-  This project was made to experience three.js and experiment with 3d designs.
-</p>
-
+This project was made to experience three.js and experiment with 3d designs.
 A curious squirrel approaches a sleeping lotus, gently touches it, and witnesses its magical transformation into a fully bloomed flower.
-
 Every major 3D element is constructed programmatically without imported 3D models.
 
 ## 🛠️ Technologies Used
@@ -68,15 +64,11 @@ Install dependencies:
 ```bash
 npm install
 ```
-
 Start the development server:
-
 ```bash
 npm run dev
 ```
-
 Create a production build:
-
 ```bash
 npm run build
 ```
@@ -84,9 +76,7 @@ npm run build
 ## 🎨 Design Philosophy
 
 Technology does not always have to solve a problem.
-
 Sometimes, it can simply create a moment of wonder.
-
 This project explores how mathematical geometry, animation, and imagination can come together to create a small interactive world.
 **Akriti Singh**
 
