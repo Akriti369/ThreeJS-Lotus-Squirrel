@@ -3,7 +3,6 @@
 <p align="center">
   <img src="./preview.png" alt="The Lotus Awakening" width="100%"/>
 </p>
----
 
 ## 🌿 About the Project
 This project was made to experience three.js and experiment with 3d designs.
